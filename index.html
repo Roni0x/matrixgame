@@ -6,7 +6,10 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="wrap"><div><div class="eyebrow">Исследование операций · Тема 12</div><h1>Решатель матричных игр</h1><p>Полное решение антагонистической игры двух игроков: седловая точка, линейное программирование, симплекс-метод и проверка оптимальных стратегий.</p></div></div></header>
+<header>
+    <div class="eyebrow">Тема 12</div>
+    <h1>Матричные игры</h1>
+</header>
 <main class="wrap">
 <section class="panel input-panel"><h2>Платёжная матрица A</h2><p class="muted">Игрок 1 максимизирует выигрыш (строки), игрок 2 минимизирует его (столбцы).</p><div class="toolbar"><div class="controls"><label>Строки m<input type="number" id="rows" min="1" max="10" value="3"></label><label>Столбцы n<input type="number" id="cols" min="1" max="10" value="4"></label><button id="resize">Изменить размер</button></div></div><div class="examples"><button id="ex31">Пример 12.31</button><button id="ex32">Пример 12.32</button><button id="clear">Очистить</button></div><div class="scroll" id="matrix"></div><small>Допустимы целые числа, десятичные дроби (1,5 или 1.5) и обыкновенные дроби (−3/7). Размер: от 1×1 до 10×10.</small><div class="actions" style="margin-top:16px"><button class="primary" id="solve">Решить задачу</button><span id="stale" class="stale"></span></div><div id="error" role="alert" class="error hidden"></div></section>
 <div id="output" aria-live="polite"></div>
